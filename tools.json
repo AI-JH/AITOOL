@@ -1,0 +1,116 @@
+{
+  "tools": [
+    {
+      "name": "ChatGPT",
+      "name_zh": "ChatGPT",
+      "url": "https://chat.openai.com/",
+      "desc": "General assistant and reasoning",
+      "desc_zh": "通用助手与推理",
+      "category": "assistant",
+      "is_hot": true,
+      "tags": ["assistant", "general"]
+    },
+    {
+      "name": "Claude",
+      "name_zh": "Claude",
+      "url": "https://claude.ai/",
+      "desc": "Long context and analysis",
+      "desc_zh": "长上下文与分析",
+      "category": "assistant",
+      "is_hot": true,
+      "tags": ["analysis", "documents"]
+    },
+    {
+      "name": "Gemini",
+      "name_zh": "Gemini",
+      "url": "https://gemini.google.com/",
+      "desc": "Google AI assistant",
+      "desc_zh": "谷歌 AI 助手",
+      "category": "assistant",
+      "tags": ["assistant", "google"]
+    },
+    {
+      "name": "Perplexity",
+      "name_zh": "Perplexity",
+      "url": "https://www.perplexity.ai/",
+      "desc": "Answer engine with citations",
+      "desc_zh": "带引用的答案引擎",
+      "category": "search",
+      "is_hot": true,
+      "tags": ["search", "research"]
+    },
+    {
+      "name": "Notion AI",
+      "name_zh": "Notion AI",
+      "url": "https://www.notion.so/product/ai",
+      "desc": "Workspace assistant",
+      "desc_zh": "协作工作区助手",
+      "category": "office",
+      "tags": ["docs", "writing"]
+    },
+    {
+      "name": "Midjourney",
+      "name_zh": "Midjourney",
+      "url": "https://www.midjourney.com/",
+      "desc": "Image generation",
+      "desc_zh": "图像生成",
+      "category": "image",
+      "is_hot": true,
+      "tags": ["image", "creative"]
+    },
+    {
+      "name": "Runway",
+      "name_zh": "Runway",
+      "url": "https://runwayml.com/",
+      "desc": "Video generation and editing",
+      "desc_zh": "视频生成与编辑",
+      "category": "video",
+      "tags": ["video", "creative"]
+    },
+    {
+      "name": "Poe",
+      "name_zh": "Poe",
+      "url": "https://poe.com/",
+      "desc": "Multi-bot chat hub",
+      "desc_zh": "多模型聊天聚合",
+      "category": "hub",
+      "tags": ["assistant", "hub"]
+    },
+    {
+      "name": "Kimi",
+      "name_zh": "Kimi",
+      "url": "https://kimi.moonshot.cn/",
+      "desc": "Chinese assistant",
+      "desc_zh": "中文助手",
+      "category": "cn",
+      "tags": ["assistant", "cn"]
+    },
+    {
+      "name": "Tongyi",
+      "name_zh": "通义",
+      "url": "https://tongyi.aliyun.com/",
+      "desc": "Alibaba AI assistant",
+      "desc_zh": "阿里 AI 助手",
+      "category": "cn",
+      "tags": ["assistant", "cn"]
+    },
+    {
+      "name": "Doubao",
+      "name_zh": "豆包",
+      "url": "https://www.doubao.com/",
+      "desc": "ByteDance assistant",
+      "desc_zh": "字节 AI 助手",
+      "category": "cn",
+      "tags": ["assistant", "cn"]
+    },
+    {
+      "name": "Cursor",
+      "name_zh": "Cursor",
+      "url": "https://www.cursor.com/",
+      "desc": "AI code editor",
+      "desc_zh": "AI 代码编辑器",
+      "category": "coding",
+      "tags": ["coding", "editor"]
+    }
+  ]
+}
